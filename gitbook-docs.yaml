@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: 知识笔记
+  structure:
+    - type: space
+      key: knowledge-book
+      title: 知识笔记
+      path: book
+      default: true
+      content:
+        directory: ./
